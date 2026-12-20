@@ -52,10 +52,10 @@ Research and side projects live here, in the open. Production work lives in priv
 
 <br>
 
-<div align="center"><img src="assets/sec_hood.svg" alt="04 Under the hood" width="100%"></div>
+<div align="center"><img src="assets/sec_hood.svg" alt="04 How I work" width="100%"></div>
 
 <div align="center">
-<a href="https://github.com/ParthaMete/Unsupervised-Sign-Gloss-Discovery"><img src="assets/anatomy.svg" alt="Anatomy of an unsupervised sign-gloss pipeline, with its documented limitations" width="100%"></a>
+<img src="assets/method.svg" alt="The evaluation-driven loop: define, baseline, build, evaluate, diagnose, iterate" width="100%">
 </div>
 
 <br>
