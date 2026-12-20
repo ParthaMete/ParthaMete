@@ -31,12 +31,13 @@ Research and side projects live here, in the open. Production work lives in priv
 
 <br>
 
-<div align="center"><img src="assets/sec_day.svg" alt="02 What a working day is made of" width="100%"></div>
+<div align="center"><img src="assets/sec_day.svg" alt="02 What I work on" width="100%"></div>
 
-- **Agents and orchestration.** Multi-agent LLM systems for conversational commerce: routing, tool use, memory and the unglamorous plumbing between them.
-- **Evaluation as a product.** Test sets, LLM-as-judge pipelines, latency tracking and failure analysis, so "it feels better" becomes a number.
-- **Safety and robustness.** Prompt-injection and jailbreak testing, so an agent's good manners hold up when the user isn't being nice.
-- **Retrieval.** Hybrid search, chunking and grounding, so answers come from somewhere I can point at.
+- **LLM agents:** multi-agent orchestration for conversational commerce, covering routing, tool use and memory.
+- **Evaluation:** test sets, LLM-as-judge pipelines, latency tracking and failure analysis.
+- **Safety:** prompt-injection and jailbreak testing.
+- **Retrieval:** hybrid search, chunking and grounding.
+- **Research on the side:** generative models, computer vision and unsupervised learning.
 
 <br>
 
@@ -52,15 +53,7 @@ Research and side projects live here, in the open. Production work lives in priv
 
 <br>
 
-<div align="center"><img src="assets/sec_hood.svg" alt="04 How I work" width="100%"></div>
-
-<div align="center">
-<img src="assets/method.svg" alt="The evaluation-driven loop: define, baseline, build, evaluate, diagnose, iterate" width="100%">
-</div>
-
-<br>
-
-<div align="center"><img src="assets/sec_stack.svg" alt="05 The stack" width="100%"></div>
+<div align="center"><img src="assets/sec_stack.svg" alt="04 The stack" width="100%"></div>
 
 <div align="center">
 <img src="assets/stack.svg" alt="Periodic table of tools" width="100%">
@@ -68,7 +61,7 @@ Research and side projects live here, in the open. Production work lives in priv
 
 <br>
 
-<div align="center"><img src="assets/sec_path.svg" alt="06 From p-values to production" width="100%"></div>
+<div align="center"><img src="assets/sec_path.svg" alt="05 From p-values to production" width="100%"></div>
 
 <div align="center">
 <img src="assets/path.svg" alt="Education and career path" width="100%">
