@@ -13,9 +13,9 @@
 
 <br>
 
-**I build AI systems and then try hard to break them.** I'm an AI/ML engineer at Rezolve, working on LLM agents, retrieval and the evaluation harnesses that decide whether any of it deserves to ship. Before that, and still alongside it, I'm a statistician turned researcher (M.Sc. Big Data Analytics, in progress) who likes generative models, computer vision and problems with no labels.
+**AI/ML engineer. I build LLM agents, and the evaluation systems that keep them honest.** At Rezolve that means multi-agent orchestration, retrieval and evaluation pipelines. Outside of it, I'm a statistician-turned-researcher (M.Sc. Big Data Analytics, in progress) working on generative models, computer vision and learning without labels.
 
-My work lives in two places. This account holds the research and side builds I can show in public; [**@ParthaMeteRezolve**](https://github.com/ParthaMeteRezolve) holds what I ship for a living, in private repositories, which is where the contribution numbers below come from.
+Research and side projects live here, in the open. Production work lives in private repositories under [**@ParthaMeteRezolve**](https://github.com/ParthaMeteRezolve), and the activity charts below are drawn from it.
 
 <div align="center">
 <img src="assets/twin.svg" alt="12 public repos, 1,013 contributions of production work this year: one engineer" width="100%">
@@ -27,12 +27,6 @@ My work lives in two places. This account holds the research and side builds I c
 
 <div align="center">
 <img src="assets/dial.svg" alt="Radial chart: 1,013 contributions over 365 days" width="100%">
-</div>
-
-<br>
-
-<div align="center">
-<img src="assets/ridge.svg" alt="Ridgeline of daily contributions by month, peaking in August" width="100%">
 </div>
 
 <br>
@@ -58,7 +52,15 @@ My work lives in two places. This account holds the research and side builds I c
 
 <br>
 
-<div align="center"><img src="assets/sec_stack.svg" alt="04 The stack" width="100%"></div>
+<div align="center"><img src="assets/sec_hood.svg" alt="04 Under the hood" width="100%"></div>
+
+<div align="center">
+<a href="https://github.com/ParthaMete/Unsupervised-Sign-Gloss-Discovery"><img src="assets/anatomy.svg" alt="Anatomy of an unsupervised sign-gloss pipeline, with its documented limitations" width="100%"></a>
+</div>
+
+<br>
+
+<div align="center"><img src="assets/sec_stack.svg" alt="05 The stack" width="100%"></div>
 
 <div align="center">
 <img src="assets/stack.svg" alt="Periodic table of tools" width="100%">
@@ -66,7 +68,7 @@ My work lives in two places. This account holds the research and side builds I c
 
 <br>
 
-<div align="center"><img src="assets/sec_path.svg" alt="05 From p-values to production" width="100%"></div>
+<div align="center"><img src="assets/sec_path.svg" alt="06 From p-values to production" width="100%"></div>
 
 <div align="center">
 <img src="assets/path.svg" alt="Education and career path" width="100%">
